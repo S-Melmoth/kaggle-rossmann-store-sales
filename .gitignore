@@ -1,9 +1,17 @@
 # Local Kaggle data and generated experiment artifacts
 /data/
-/artifacts/
 /rossmann-store-sales.zip
+/artifacts/*
+!/artifacts/plots/
+!/artifacts/experiments_summary.json
+!/artifacts/experiments_table.md
+!/artifacts/error_analysis/
+/artifacts/error_analysis/*
+!/artifacts/error_analysis/errors_summary.json
+!/artifacts/error_analysis/pooled_val_diagnostics.csv
 
 # Python environments and caches
+catboost_info/
 /.venv/
 /venv/
 __pycache__/
