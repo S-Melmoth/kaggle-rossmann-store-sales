@@ -160,6 +160,6 @@ add_md("""## 9. Итоги
 3. Короткий 7-дневный лаг не улучшил прогноз на 42 дня, а линейная модель при добавлении всех признаков ухудшила результат на 3.45%, возможно, из-за взаимной корреляции признаков.
 4. Проверена граница насыщения: добавление 10 дополнительных инженерных признаков (41 признак) не дало прироста (RMSPE 15.29% против 15.11% у Full, разница +0.20 п.п.), подтвердив оптимальность набора из 31 признака.""")
 
-out_path = Path("notebooks/analysis.ipynb") if Path("notebooks").exists() else Path("kaggle_rossmann_store_sales/notebooks/analysis.ipynb")
+out_path = Path("notebooks/analysis_hw2.ipynb") if Path("notebooks").exists() else Path("kaggle_rossmann_store_sales/notebooks/analysis_hw2.ipynb")
 out_path.write_text(json.dumps(nb, indent=2, ensure_ascii=False), encoding="utf-8")
 print(f"Notebook written to {out_path}!")

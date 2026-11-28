@@ -1,0 +1,18 @@
+{
+  "data_path": "data/train.csv",
+  "store_path": "data/store.csv",
+  "model_config_path": "configs/experiments/exp4_catboost_full.json",
+  "output_dir": "artifacts/error_analysis",
+  "plots_dir": "artifacts/plots",
+  "window_days": 42,
+  "recent_days": 28,
+  "year_lag_days": 364,
+  "bootstrap_samples": 1000,
+  "seed": 42,
+  "robustness": {
+    "seeds": [42, 123, 456, 777, 2025],
+    "train_fractions": [1.0, 0.5, 0.2],
+    "noise_sigmas": [0.0, 0.02, 0.05, 0.10],
+    "noise_repeats": 5
+  }
+}
